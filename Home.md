@@ -10,7 +10,7 @@ It helps identify common **security issues** and **misconfigurations** that can 
 - Encrypted HTTPS connections
 - Overall website security posture
 
-The tool provides a fast, reliable snapshot of your website’s current SSL/TLS health.
+The tool provides a fast, reliable snapshot of your website’s current **SSL/TLS health**.
 
 ---
 
@@ -23,7 +23,7 @@ When you run a check against a target domain, the SSL Check Tool automatically e
 - HTTPS configuration against **industry best practices**
 - Common security issues that can trigger browser warnings
 
-This makes it suitable for both quick diagnostics and routine security reviews.
+This makes it suitable for both **quick diagnostics** and **routine security reviews**.
 
 ---
 
@@ -38,7 +38,7 @@ SSL Check Tool is designed for:
 - Website Owners  
 - Hosting Providers and Agencies  
 
-Anyone who needs quick visibility into SSL/TLS configuration health will benefit from this tool.
+Anyone who needs quick visibility into **SSL/TLS configuration health** will benefit from this tool.
 
 ---
 
@@ -56,7 +56,7 @@ Anyone who needs quick visibility into SSL/TLS configuration health will benefit
 
 The hosted version of the SSL Check Tool is available at:
 
-👉 https://sslchecktool.com
+👉 **https://sslchecktool.com**
 
 No installation is required — simply enter a domain and run the check.
 
@@ -86,7 +86,7 @@ Each page provides focused guidance and actionable recommendations.
 
 ## 🚀 Getting Started
 
-1. Visit https://sslchecktool.com  
+1. Visit **https://sslchecktool.com**  
 2. Enter your domain name  
 3. Run the SSL check  
 4. Review results and apply recommended fixes  
@@ -96,7 +96,8 @@ Each page provides focused guidance and actionable recommendations.
 ## 📌 Wiki Navigation
 
 Use the Wiki sidebar to explore:
-- Tool-specific documentation
-- Fix guides
-- SSL/TLS best practices
-- Security troubleshooting resources
+
+- Tool-specific documentation  
+- Fix guides  
+- SSL/TLS best practices  
+- Security troubleshooting resources  
